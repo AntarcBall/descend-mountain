@@ -51,7 +51,9 @@ def main():
         print(f"End point: {path[-1]}")
     
     print("Visualizing terrain and path...")
-    plot_terrain_and_path(terrain, path, start_point, contour_info)
+    # Pass coordinates to enable satellite background
+    coordinates = (target_lat, target_lon)
+    plot_terrain_and_path(terrain, path, start_point, contour_info, coordinates=coordinates, show_satellite=True)
     
     print("Visualization complete.")
     
